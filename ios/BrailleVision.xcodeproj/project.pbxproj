@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F170B73DD79F80039038353 /* RecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A058AFF4020DDFF88E3960E7 /* RecognitionService.swift */; };
+		1EECB0E9376DD5F95C0D445A /* SpeechManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E498F8DDC24E10B0ACAE03 /* SpeechManager.swift */; };
+		33E7A78A0A7643105DD2EE8C /* CameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10C6839C8EE1DC6FFA59C512 /* CameraManager.swift */; };
+		46AC44B7250286EF3CE76827 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ACD0F489F81C79E415E5C9B /* ResultView.swift */; };
+		522E0726BB0A9FA2B62A7210 /* ScanFeedbackController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24807FEDD19A627B416EA944 /* ScanFeedbackController.swift */; };
+		5501E819CDA8A9CC02138EF6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F883DBDCBD66D589ECC546D /* SettingsView.swift */; };
+		651FB60C3B40F56A92665652 /* ChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA615C3A30FB5C7C588B98B6 /* ChatService.swift */; };
+		6B7F87F7402BB052BE4C1D0C /* BrailleOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DAEBD5A91617913A93534A7 /* BrailleOverlayView.swift */; };
+		6CCC9B75F63E020C5255B937 /* FrameAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 814B4552D461EA2927659935 /* FrameAnalyzer.swift */; };
+		716EF31A4697F7C38078DDA6 /* Earcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD716682E3AC067BD1B8A119 /* Earcon.swift */; };
+		83F47D5BE6C2DD11176AF8CA /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DBFDAB9662DC49290EC8AB0 /* HistoryView.swift */; };
+		9ACF8AB34B8D9F8230E41987 /* CameraScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D58FD91266B6B39CB4310C32 /* CameraScanView.swift */; };
+		A896E966BC7D6E43C3B7015A /* CameraPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6603F489E168448B06C12359 /* CameraPreview.swift */; };
+		BCE94FF77CAA058797B4B8F6 /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A37F2E9AE2B27BE828FD4A52 /* HistoryStore.swift */; };
+		BD6B1360B30FAB6508B05A64 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1348DC7F987425FFE7EFC51A /* AppConfig.swift */; };
+		CCB079ADC7795047B03CE389 /* BrailleVisionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DE78F7BC20D00A1BEE9341 /* BrailleVisionApp.swift */; };
+		D183EFB7AA80E24CBE72B22D /* sample_braille.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AFAEC3E8284F0AC3F98BAB72 /* sample_braille.jpg */; };
+		D684FA3CA62ED0D3D5C17691 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB53872502DC9301730AA768 /* Assets.xcassets */; };
+		D7EA3BF50B91B34574EA549D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BBE1F744CFB7496B0709AC8 /* ContentView.swift */; };
+		DA90951CAE7C45B440F307AB /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43306EC3E0AE57C8423D4150 /* Haptics.swift */; };
+		DD40B1FD84E405E20AC79431 /* VoiceInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE256535553C6DF4A4CC4C1D /* VoiceInput.swift */; };
+		EC4DCCB515A53E176BCAF533 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B68D124010330FD659B828 /* Components.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04B68D124010330FD659B828 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		10C6839C8EE1DC6FFA59C512 /* CameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraManager.swift; sourceTree = "<group>"; };
+		1348DC7F987425FFE7EFC51A /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		1DBFDAB9662DC49290EC8AB0 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		1F883DBDCBD66D589ECC546D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		24807FEDD19A627B416EA944 /* ScanFeedbackController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanFeedbackController.swift; sourceTree = "<group>"; };
+		39EBD443B9C166079969B40E /* BrailleVision.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BrailleVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3ACD0F489F81C79E415E5C9B /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		43306EC3E0AE57C8423D4150 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		5BBE1F744CFB7496B0709AC8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6603F489E168448B06C12359 /* CameraPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreview.swift; sourceTree = "<group>"; };
+		814B4552D461EA2927659935 /* FrameAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameAnalyzer.swift; sourceTree = "<group>"; };
+		9DAEBD5A91617913A93534A7 /* BrailleOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrailleOverlayView.swift; sourceTree = "<group>"; };
+		A058AFF4020DDFF88E3960E7 /* RecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecognitionService.swift; sourceTree = "<group>"; };
+		A37F2E9AE2B27BE828FD4A52 /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryStore.swift; sourceTree = "<group>"; };
+		AD716682E3AC067BD1B8A119 /* Earcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Earcon.swift; sourceTree = "<group>"; };
+		AE256535553C6DF4A4CC4C1D /* VoiceInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInput.swift; sourceTree = "<group>"; };
+		AFAEC3E8284F0AC3F98BAB72 /* sample_braille.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = sample_braille.jpg; sourceTree = "<group>"; };
+		B9B510D342888C4774FDC017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BB53872502DC9301730AA768 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D0DE78F7BC20D00A1BEE9341 /* BrailleVisionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrailleVisionApp.swift; sourceTree = "<group>"; };
+		D58FD91266B6B39CB4310C32 /* CameraScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraScanView.swift; sourceTree = "<group>"; };
+		DA615C3A30FB5C7C588B98B6 /* ChatService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatService.swift; sourceTree = "<group>"; };
+		E2E498F8DDC24E10B0ACAE03 /* SpeechManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0042D1B259C5A3B7B00CEDA6 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				DA615C3A30FB5C7C588B98B6 /* ChatService.swift */,
+				AE256535553C6DF4A4CC4C1D /* VoiceInput.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		1B61B87A39336D758203BCBC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				39EBD443B9C166079969B40E /* BrailleVision.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		46696F2064D9DE5BE1F3BA89 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AFAEC3E8284F0AC3F98BAB72 /* sample_braille.jpg */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		64AB856C57454F61CC4AD100 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				10C6839C8EE1DC6FFA59C512 /* CameraManager.swift */,
+				6603F489E168448B06C12359 /* CameraPreview.swift */,
+				D58FD91266B6B39CB4310C32 /* CameraScanView.swift */,
+				814B4552D461EA2927659935 /* FrameAnalyzer.swift */,
+				24807FEDD19A627B416EA944 /* ScanFeedbackController.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		76B08440C5DD9A4242F8FC18 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				04B68D124010330FD659B828 /* Components.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		9621CCEEF70BEF025C2149D5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1348DC7F987425FFE7EFC51A /* AppConfig.swift */,
+				BB53872502DC9301730AA768 /* Assets.xcassets */,
+				9DAEBD5A91617913A93534A7 /* BrailleOverlayView.swift */,
+				D0DE78F7BC20D00A1BEE9341 /* BrailleVisionApp.swift */,
+				5BBE1F744CFB7496B0709AC8 /* ContentView.swift */,
+				B9B510D342888C4774FDC017 /* Info.plist */,
+				A058AFF4020DDFF88E3960E7 /* RecognitionService.swift */,
+				3ACD0F489F81C79E415E5C9B /* ResultView.swift */,
+				1F883DBDCBD66D589ECC546D /* SettingsView.swift */,
+				E2E498F8DDC24E10B0ACAE03 /* SpeechManager.swift */,
+				64AB856C57454F61CC4AD100 /* Camera */,
+				0042D1B259C5A3B7B00CEDA6 /* Chat */,
+				9BE1584CC5562E8C2C6B8E9F /* Feedback */,
+				FFF29D6C94F184082EB2665E /* History */,
+				46696F2064D9DE5BE1F3BA89 /* Resources */,
+				76B08440C5DD9A4242F8FC18 /* UI */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		9BE1584CC5562E8C2C6B8E9F /* Feedback */ = {
+			isa = PBXGroup;
+			children = (
+				AD716682E3AC067BD1B8A119 /* Earcon.swift */,
+				43306EC3E0AE57C8423D4150 /* Haptics.swift */,
+			);
+			path = Feedback;
+			sourceTree = "<group>";
+		};
+		EB659C8B1EA9AB9909F356A6 = {
+			isa = PBXGroup;
+			children = (
+				9621CCEEF70BEF025C2149D5 /* Sources */,
+				1B61B87A39336D758203BCBC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FFF29D6C94F184082EB2665E /* History */ = {
+			isa = PBXGroup;
+			children = (
+				A37F2E9AE2B27BE828FD4A52 /* HistoryStore.swift */,
+				1DBFDAB9662DC49290EC8AB0 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B0486D5DA5443F9CCEAD171B /* BrailleVision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E73FCFCB9F72BCBE0116D9C1 /* Build configuration list for PBXNativeTarget "BrailleVision" */;
+			buildPhases = (
+				62B0E97B9C7FA27F7CE6C56E /* Sources */,
+				071847DED0D4503AD523E8F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BrailleVision;
+			packageProductDependencies = (
+			);
+			productName = BrailleVision;
+			productReference = 39EBD443B9C166079969B40E /* BrailleVision.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B319158EC3B0BE89793F574 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B0486D5DA5443F9CCEAD171B = {
+						DevelopmentTeam = 6B3F83L57N;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 50D4C4809F08CC55E7C0EEDC /* Build configuration list for PBXProject "BrailleVision" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = EB659C8B1EA9AB9909F356A6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1B61B87A39336D758203BCBC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B0486D5DA5443F9CCEAD171B /* BrailleVision */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		071847DED0D4503AD523E8F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D684FA3CA62ED0D3D5C17691 /* Assets.xcassets in Resources */,
+				D183EFB7AA80E24CBE72B22D /* sample_braille.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		62B0E97B9C7FA27F7CE6C56E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD6B1360B30FAB6508B05A64 /* AppConfig.swift in Sources */,
+				6B7F87F7402BB052BE4C1D0C /* BrailleOverlayView.swift in Sources */,
+				CCB079ADC7795047B03CE389 /* BrailleVisionApp.swift in Sources */,
+				33E7A78A0A7643105DD2EE8C /* CameraManager.swift in Sources */,
+				A896E966BC7D6E43C3B7015A /* CameraPreview.swift in Sources */,
+				9ACF8AB34B8D9F8230E41987 /* CameraScanView.swift in Sources */,
+				651FB60C3B40F56A92665652 /* ChatService.swift in Sources */,
+				EC4DCCB515A53E176BCAF533 /* Components.swift in Sources */,
+				D7EA3BF50B91B34574EA549D /* ContentView.swift in Sources */,
+				716EF31A4697F7C38078DDA6 /* Earcon.swift in Sources */,
+				6CCC9B75F63E020C5255B937 /* FrameAnalyzer.swift in Sources */,
+				DA90951CAE7C45B440F307AB /* Haptics.swift in Sources */,
+				BCE94FF77CAA058797B4B8F6 /* HistoryStore.swift in Sources */,
+				83F47D5BE6C2DD11176AF8CA /* HistoryView.swift in Sources */,
+				0F170B73DD79F80039038353 /* RecognitionService.swift in Sources */,
+				46AC44B7250286EF3CE76827 /* ResultView.swift in Sources */,
+				522E0726BB0A9FA2B62A7210 /* ScanFeedbackController.swift in Sources */,
+				5501E819CDA8A9CC02138EF6 /* SettingsView.swift in Sources */,
+				1EECB0E9376DD5F95C0D445A /* SpeechManager.swift in Sources */,
+				DD40B1FD84E405E20AC79431 /* VoiceInput.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		54F5CC2B1DBC99335586D52D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.braillevision.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8758C8B4D67A35229858A152 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.braillevision.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D6642834B986D1A42E5A8B41 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6B3F83L57N;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F8F27BFECFD04F4D0B945EE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6B3F83L57N;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		50D4C4809F08CC55E7C0EEDC /* Build configuration list for PBXProject "BrailleVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8F27BFECFD04F4D0B945EE9 /* Debug */,
+				D6642834B986D1A42E5A8B41 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E73FCFCB9F72BCBE0116D9C1 /* Build configuration list for PBXNativeTarget "BrailleVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54F5CC2B1DBC99335586D52D /* Debug */,
+				8758C8B4D67A35229858A152 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2B319158EC3B0BE89793F574 /* Project object */;
+}

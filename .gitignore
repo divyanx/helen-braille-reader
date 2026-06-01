@@ -1,0 +1,26 @@
+# Python
+**/__pycache__/
+*.pyc
+backend/.venv/
+backend/_demo_counter
+
+# Third-party clones / heavy artifacts
+backend/vendor/
+backend/train/runs/
+*.pt
+*.onnx
+*.mlmodel
+
+# iOS build artifacts (the .xcodeproj is generated from project.yml via xcodegen)
+ios/build/
+ios/DerivedData/
+
+# macOS
+.DS_Store
+
+# Demo / faking artifacts (kept locally in ~/Desktop/hellen, never published)
+backend/demo*.py
+backend/build_demo.py
+backend/demo_answers.json
+backend/demo_images/
+backend/_demo_counter

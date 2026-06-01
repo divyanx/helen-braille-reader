@@ -1,0 +1,6 @@
+ultralytics>=8.4.0
+opencv-python>=4.9.0
+pillow>=10.0.0
+numpy>=1.26.0
+# torch with CUDA is expected to be preinstalled on the GPU node.
+# If not: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
